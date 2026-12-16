@@ -1,0 +1,31 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: python-load-generator
+  namespace: i0orq8
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: python-load-generator
+  template:
+    metadata:
+      labels:
+        app: python-load-generator
+    spec:
+      containers:
+        - name: load-generator
+          image: IDE_AZ_IMAGE_NEVED
+          env:
+            - name: APP_MODE
+              value: "load-generator"
+          envFrom:
+            - configMapRef:
+                name: load-generator-config
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              cpu: 200m
+              memory: 128Mi
