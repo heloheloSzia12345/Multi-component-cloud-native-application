@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: load-generator
-          image: IDE_AZ_IMAGE_NEVED
+          image: sreterakos/python-app
           env:
             - name: APP_MODE
               value: "load-generator"
