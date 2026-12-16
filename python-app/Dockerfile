@@ -10,4 +10,4 @@ COPY app.py .
 ENV APP_MODE=server
 EXPOSE 5000
 
-CMD ["python", "app.py"]
+CMD ["python3", "app.py"]

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Kubernetes homework</title>
+</head>
+<body>
+  <h1>Kubernetes homework</h1>
+
+  <button onclick="hivas('/api/message')">Üzenet</button>
+  <button onclick="hivas('/api/info')">Backend info</button>
+  <button onclick="hivas('/api/compute?seconds=5')">Számítás (5 mp)</button>
+
+  <pre id="valasz"></pre>
+
+  <script>
+    function hivas(url) {
+      document.getElementById('valasz').textContent = 'Várakozás...';
+      fetch(url)
+        .then(r => r.json())
+        .then(d => document.getElementById('valasz').textContent = JSON.stringify(d, null, 2))
+        .catch(e => document.getElementById('valasz').textContent = 'Hiba: ' + e);
+    }
+  </script>
+</body>
+</html>
