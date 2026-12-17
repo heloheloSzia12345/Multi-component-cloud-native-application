@@ -2,7 +2,7 @@
 set -euo pipefail
 
 RELEASE="webapp"
-CHART="./helm/webapp"
+CHART="./helm/I0ORQ8HW"
 NAMESPACE="i0orq8"
 
 if ! command -v helm >/dev/null 2>&1; then

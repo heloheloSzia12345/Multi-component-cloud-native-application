@@ -1,5 +1,5 @@
 apiVersion: v2
-name: webapp
+name: I0ORQ8HW
 description: A Two-Tier Web Application with Nginx, Python, Kubernetes HPA
 type: application
 version: 0.1.0
