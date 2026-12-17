@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: python-backend
-          image: sreterakos/python-app
+          image: sreterakos/python-app:2.0
           ports:
             - containerPort: 5000
           env:
